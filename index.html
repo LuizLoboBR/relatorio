@@ -1,0 +1,60 @@
+
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatórios de Vendas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f9fa;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        a {
+            display: block;
+            margin: 10px auto;
+            padding: 12px;
+            background: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 18px;
+            max-width: 300px;
+        }
+        a:hover {
+            background: #45a049;
+        }
+        #conteudo {
+            display: none;
+        }
+    </style>
+    <script>
+        function solicitarSenha() {
+            var senha = prompt("Digite a senha para acessar os relatórios:");
+            if (senha === "1234") { // 🔑 troque aqui pela sua senha
+                document.getElementById("conteudo").style.display = "block";
+            } else {
+                alert("Senha incorreta! Acesso negado.");
+                solicitarSenha();
+            }
+        }
+        window.onload = solicitarSenha;
+    </script>
+</head>
+<body>
+    <div id="conteudo">
+        <h1>Relatórios de Vendedores</h1>
+<a href="ROBSON.html">ROBSON</a>
+<a href="VALENTINO.html">VALENTINO</a>
+<a href="LUIZ_LIMA.html">LUIZ LIMA</a>
+<a href="CAVAGUTI_-_CG.html">CAVAGUTI - CG</a>
+
+    </div>
+</body>
+</html>
